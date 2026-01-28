@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Shelbi Nunley Experiential Design - Sculptural worlds for luxury brands. Spirits, Fashion, Hospitality, Culture.">
+<title>Shelbi Nunley | Experiential Design Catalog</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Helvetica',sans-serif;background:#1a1a1a;color:#3a3a3a;line-height:1.6}
+.catalog{max-width:1200px;margin:0 auto;background:#fff}
+.page{width:100%;min-height:100vh;position:relative;background:#fff;page-break-after:always;overflow:hidden}
+.serif{font-family:'Cormorant Garamond',serif}
+.cover{background:linear-gradient(135deg,rgba(0,0,0,0.7),rgba(0,0,0,0.4)),#2c1810;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;padding:80px 60px;background-size:cover;background-position:center}
+.cover h1{font-size:48px;font-weight:300;letter-spacing:8px;margin-bottom:60px}
+.cover h2{font-size:72px;font-weight:700;line-height:1.1;margin-bottom:40px;letter-spacing:2px}
+.cover p{font-size:20px;letter-spacing:3px;opacity:0.9}
+.philosophy{background:#f5f1e8;display:flex;align-items:center;justify-content:center;padding:100px 80px;text-align:center}
+.philosophy h2{font-size:42px;font-weight:700;line-height:1.4;margin-bottom:60px;color:#000}
+.philosophy p{font-size:18px;line-height:2;margin-bottom:30px}
+.divider{background:linear-gradient(to bottom,rgba(0,0,0,0.3),rgba(0,0,0,0.6)),#333;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding:80px 60px;color:#fff}
+.divider h2{font-size:64px;font-weight:700;letter-spacing:3px;margin-bottom:20px}
+.divider p{font-size:20px;letter-spacing:2px;opacity:0.9}
+.exhibition{display:flex;flex-direction:column}
+.hero{width:100%;height:65%;display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,0.4);font-size:14px;letter-spacing:2px;background-size:cover;background-position:center}
+.details{padding:40px 50px;height:35%;background:#fff}
+.details h3{font-size:36px;margin-bottom:8px;color:#000}
+.tagline{font-size:16px;font-style:italic;color:#666;margin-bottom:20px}
+.description{font-size:13px;line-height:1.6;margin-bottom:25px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:30px;font-size:11px}
+.stats{display:flex;gap:30px;margin-top:15px}
+.stat-value{font-size:14px;font-weight:600;color:#b8860b}
+.grid-page{padding:60px 50px}
+.grid-header h3{font-size:32px;margin-bottom:8px;color:#000}
+.grid-header p{font-size:14px;color:#666;margin-bottom:40px}
+.install-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
+.item{text-align:center}
+.item-img{width:100%;aspect-ratio:4/3;background:linear-gradient(135deg,#e8e8e8,#f5f5f5);margin-bottom:12px;border-radius:4px;display:flex;align-items:center;justify-content:center;color:#999;font-size:9px;background-size:cover;background-position:center}
+.item h4{font-size:12px;font-weight:600;margin-bottom:6px}
+.item .price{font-size:14px;font-weight:700;color:#b8860b}
+.contact{background:#f5f1e8;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:80px 100px;text-align:center}
+.contact h2{font-size:42px;margin-bottom:60px}
+.form-container{width:100%;max-width:600px;background:#fff;padding:40px;border-radius:8px;margin-top:40px}
+.form-group{margin-bottom:25px;text-align:left}
+.form-group label{display:block;font-size:12px;font-weight:700;letter-spacing:1px;margin-bottom:8px;color:#000}
+.form-group input,.form-group textarea,.form-group select{width:100%;padding:12px;border:2px solid #e0e0e0;border-radius:4px;font-size:14px;font-family:'Helvetica',sans-serif}
+.form-group input:focus,.form-group textarea:focus,.form-group select:focus{outline:none;border-color:#b8860b}
+.form-group textarea{min-height:120px;resize:vertical}
+.submit-btn{background:#b8860b;color:#fff;border:none;padding:15px 40px;font-size:16px;font-weight:700;cursor:pointer;border-radius:4px;width:100%;transition:background 0.3s}
+.submit-btn:hover{background:#d4af37}
+.success-message{display:none;background:#4CAF50;color:#fff;padding:20px;border-radius:4px;margin-top:20px;text-align:center}
+.nav{position:fixed;bottom:30px;right:30px;display:flex;gap:15px;z-index:1000}
+.btn{background:#b8860b;color:#fff;border:none;padding:15px 25px;font-size:14px;font-weight:600;cursor:pointer;border-radius:4px;transition:background 0.3s}
+.btn:hover{background:#d4af37}
+.indicator{position:fixed;top:30px;right:30px;background:rgba(0,0,0,0.8);color:#fff;padding:10px 20px;border-radius:4px;font-size:12px;z-index:1000}
+@media(max-width:768px){
+.cover h2{font-size:48px}
+.install-grid{grid-template-columns:repeat(2,1fr)}
+.grid{grid-template-columns:1fr}
+.nav{bottom:20px;right:20px}
+.indicator{top:20px;right:20px}
+}
+@media print{.nav,.indicator{display:none}.page{page-break-after:always}}
+</style>
+</head>
+<body>
+<div class="indicator">Page <span id="current">1</span> of 36</div>
+<div class="catalog">
+
+<!-- PAGE 1: COVER -->
+<div class="page cover" style="background-image:linear-gradient(135deg,rgba(0,0,0,0.7),rgba(0,0,0,0.4)),url('YOUR_COVER_IMAGE.jpg')">
+<h1 class="serif">SHELBI NUNLEY</h1>
+<h2 class="serif">SCULPTURAL WORLDS<br>FOR LUXURY BRANDS</h2>
+<p>Spirits | Fashion | Hospitality | Culture</p>
+</div>
+
+<!-- PAGE 2: PHILOSOPHY -->
+<div class="page philosophy">
+<div><h2 class="serif">THIS IS NOT AN EVENT MENU.<br>THIS IS A CULTURAL REAL ESTATE CATALOG.</h2>
+<p>Every installation is a repeatable IP asset.</p>
+<p>Every exhibition is a franchisable concept.</p>
+<p>Every collectible is equity in memory.</p>
+<p style="margin-top:60px">We don't design events.<br>We build stages where culture happens.</p>
+<p style="font-size:24px;font-weight:500;color:#b8860b;margin-top:60px" class="serif">And stages appreciate in value.</p>
+</div></div>
+
+<!-- PAGE 3: TABLE OF CONTENTS -->
+<div class="page" style="padding:60px 80px;display:flex;gap:60px">
+<div style="flex:1"><h2 style="font-size:36px;margin-bottom:40px" class="serif">CONTENTS</h2>
+<div style="font-size:13px;line-height:2.2">
+<p><strong>HOW TO WORK WITH US</strong> ................. 4</p>
+<p style="margin-top:20px;font-size:11px;font-weight:700;color:#b8860b">SIGNATURE EXHIBITIONS</p>
+<p>Cathedral Bar™ ....................................... 6</p>
+<p>Candle Sanctuary™ ............................... 7</p>
+<p>Lantern Forest™ .................................... 8</p>
+<p>Cleopatra Gold Portal™ ........................ 9</p>
+<p>Cinematic Chef's Table™ ...................... 10</p>
+<p>Illuminated Woman™ ............................ 11</p>
+<p>Foam Ruin Lounge™ ............................. 12</p>
+<p>Burning Woman™ .................................. 13</p>
+<p>Desert Apothecary™ ............................. 14</p>
+<p>Firelight Feast™ .................................... 15</p>
+<p>Projection Mapping™ ............................ 16</p>
+<p>Still-Life Lab™ ...................................... 17</p>
+<p>Creators Gallery™ ................................ 18</p>
+<p>Cascading Worlds™ .............................. 19</p>
+<p>Petal Tunnel™ ...................................... 20</p>
+<p>Heritage Hacienda™ ............................. 21</p>
+<p>PHX: Four Chapters™ ........................... 22</p>
+</div></div>
+<div style="flex:1;padding-top:100px"><div style="font-size:13px;line-height:2.2">
+<p style="font-size:11px;font-weight:700;color:#b8860b">À LA CARTE INSTALLATIONS</p>
+<p>Sculptural Surrealism ........................... 24</p>
+<p>Still-Life Chaos .................................... 25</p>
+<p>Paper Couture ...................................... 26</p>
+<p>Cascading Worlds ................................ 27</p>
+<p>Textured Walls ..................................... 28</p>
+<p>Dining Environments ............................ 29</p>
+<p>Monumental Figures ............................. 30</p>
+<p style="margin-top:30px"><strong>CURATED PACKAGES</strong> .............. 31</p>
+<p><strong>COLLECTIBLE OBJECTS</strong> ............. 32</p>
+<p><strong>SPONSORSHIP</strong> ........................... 33</p>
+<p><strong>PRICING OVERVIEW</strong> ................... 34</p>
+<p><strong>TERMS & TIMELINE</strong> .................... 35</p>
+<p><strong>CONTACT & INQUIRY</strong> .................. 36</p>
+</div></div></div>
+
+<!-- PAGE 4: HOW TO WORK WITH US -->
+<div class="page" style="display:flex">
+<div style="width:60%;padding:60px 50px">
+<h2 style="font-size:36px;margin-bottom:50px" class="serif">HOW TO WORK WITH US</h2>
+<div style="margin-bottom:40px">
+<h3 style="font-size:18px;font-weight:700;margin-bottom:10px;letter-spacing:1px">1. SIGNATURE EXHIBITIONS</h3>
+<p style="font-size:13px;line-height:1.8;margin-bottom:15px">17 fully designed experiential worlds. Turn-key experiences with curated installations, collectibles, and editorial documentation.</p>
+<p style="font-size:11px;color:#666">Investment: $20K–$500K | Timeline: 6–16 weeks<br>Best For: National brands, luxury hospitality, tourism boards</p>
+</div>
+<div style="margin-bottom:40px">
+<h3 style="font-size:18px;font-weight:700;margin-bottom:10px;letter-spacing:1px">2. À LA CARTE INSTALLATIONS</h3>
+<p style="font-size:13px;line-height:1.8;margin-bottom:15px">70+ modular sculptural elements. Build your own world from our installation library.</p>
+<p style="font-size:11px;color:#666">Investment: $1K–$6K per piece | Timeline: 1–3 weeks<br>Best For: Layering multiple pieces, budget-conscious projects</p>
+</div>
+<div>
+<h3 style="font-size:18px;font-weight:700;margin-bottom:10px;letter-spacing:1px">3. BESPOKE COMMISSIONS</h3>
+<p style="font-size:13px;line-height:1.8;margin-bottom:15px">Custom design tailored to your brand story. Original concepts developed from scratch.</p>
+<p style="font-size:11px;color:#666">Investment: Starting at $100K | Timeline: 12–20 weeks<br>Best For: Unique brand moments, international destinations</p>
+</div>
+</div>
+<div style="width:40%;background:linear-gradient(135deg,#b8860b,#d4af37)"></div>
+</div>
+
+<!-- PAGE 5: SECTION DIVIDER -->
+<div class="page divider">
+<h2 class="serif">SIGNATURE EXHIBITIONS</h2>
+<p>17 Fully Designed Experiential Worlds</p>
+</div>
+
+<!-- PAGES 6-21: SIGNATURE EXHIBITIONS (16 exhibitions) -->
+<div class="page exhibition">
+<div class="hero" style="background:linear-gradient(135deg,rgba(0,0,0,0.4),rgba(0,0,0,0.2)),#2c1810">REPLACE WITH YOUR IMAGE</div>
+<div class="details">
+<h3 class="serif">THE CATHEDRAL BAR™</h3>
+<p class="tagline">Ancient ruins meet liquid light</p>
+<p class="description">Foam-carved columns, backlit bottle shelves, and a cascading chandelier that feels like frozen water mid-fall. Transform your spirits launch into a temple where guests don't just taste—they enter a world.</p>
+<div class="grid">
+<div><p style="font-size:11px;line-height:1.8">Foam-carved columns • Liquid Light chandelier • Backlit shelves • Collectible glassware • Atmospheric lighting</p></div>
+<div class="stats">
+<div><div style="font-size:9px;font-weight:700;color:#666">INVESTMENT</div><div class="stat-value">$50K–$120K</div></div>
+<div><div style="font-size:9px;font-weight:700;color:#666">TIMELINE</div><div class="stat-value">6–8 weeks</div></div>
+</div></div></div></div>
+
+<div class="page exhibition">
+<div class="hero" style="background:linear-gradient(135deg,rgba(0,0,0,0.3),rgba(0,0,0,0.1)),#d4a574">REPLACE WITH YOUR IMAGE</div>
+<div class="details">
+<h3 class="serif">THE CANDLE SANCTUARY™</h3>
+<p class="tagline">Ritual experience with The Melting God</p>
+<p class="description">A participatory ritual space where 100+ candles surround a 12-ft wax deity. Guests don't observe—they become part of the ceremony.</p>
+<div class="grid">
+<div><p style="font-size:11px;line-height:1.8">The Melting God centerpiece • 100+ pillar candles • Wireframe chandelier • Candle-making stations • Scent design</p></div>
+<div class="stats">
+<div><div style="font-size:9px;font-weight:700;color:#666">INVESTMENT</div><div class="stat-value">$40K–$90K</div></div>
+<div><div style="font-size:9px;font-weight:700;color:#666">TIMELINE</div><div class="stat-value">6–8 weeks</div></div>
+</div></div></div></div>
+
+<div class="page exhibition">
+<div class="hero" style="background:linear-gradient(135deg,rgba(139,0,0,0.4),rgba(220,20,60,0.3)),#8b0000">REPLACE WITH YOUR IMAGE</div>
+<div class="details">
+<h3 class="serif">LANTERN FOREST™</h3>
+<p class="tagline">Monochromatic atmospheric immersion</p>
+<p class="description">100–200 paper lanterns create instant world-building. A single color saturates the space—red for celebration, gold for luxury, cream for romance.</p>
+<div class="grid">
+<div><p style="font-size:11px;line-height:1.8">100–200 paper lanterns • Cultural sculptural elements • Tropical or seasonal floral bar • Full venue takeover</p></div>
+<div class="stats">
+<div><div style="font-size:9px;font-weight:700;color:#666">INVESTMENT</div><div class="stat-value">$30K–$70K</div></div>
+<div><div style="font-size:9px;font-weight:700;color:#666">TIMELINE</div><div class="stat-value">3–4 weeks</div></div>
+</div></div></div></div>
+
+<div class="page exhibition">
+<div class="hero" style="background:linear-gradient(135deg,rgba(184,134,11,0.4),rgba(212,175,55,0.3)),#b8860b">REPLACE WITH YOUR IMAGE</div>
+<div class="details">
+<h3 class="serif">CLEOPATRA GOLD PORTAL™</h3>
+<p class="tagline">Sculpted gold surrealism</p>
+<p class="description">A 10–15 ft golden portal—walk through a Schiaparelli dream. Hammered gold texture, hieroglyphic details, body-fragment sculptures.</p>
+<div class="grid">
+<div><p style="font-size:11px;line-height:1.8">10–15 ft golden portal • Hammered gold texture • Hieroglyphic details • Body-fragment sculptures</p></div>
+<div class="stats">
+<div><div style="font-size:9px;font-weight:700;color:#666">INVESTMENT</div><div class="stat-value">$25K–$60K</div></div>
+<div><div style="font-size:9px;font-weight:700;color:#666">TIMELINE</div><div class="stat-value">6–8 weeks</div></div>
+</div></div></div></div>
+
+<div class="page exhibition">
+<div class="hero" style="background:linear-gradient(135deg,rgba(0,0,0,0.5),rgba(0,0,0,0.3)),#1a1a1a">REPLACE WITH YOUR IMAGE</div>
+<div class="details">
+<h3 class="serif">CINEMATIC CHEF'S TABLE™</h3>
+<p class="tagline">Film-scene dinner</p>
+<p class="description">Every frame is editorial-grade. Ice House or warehouse transformation with dramatic lighting—shadows, spotlights, candles. Chef-driven narrative menu.</p>
+<div class="grid">
+<div><p style="font-size:11px;line-height:1.8">Venue transformation • Long table for 20–50 • Dramatic lighting design • Ice sculptures + candles • Chef collaboration</p></div>
+<div class="stats">
+<div><div style="font-size:9px;font-weight:700;color:#666">INVESTMENT</div><div class="stat-value">$50K–$100K</div></div>
+<div><div style="font-size:9px;font-weight:700;color:#666">TIMELINE</div><div class="stat-value">6–8 weeks</div></div>
+</div></div></div></div>
+
+<div class="page exhibition">
+<div class="hero" style="background:linear-gradient(135deg,rgba(255,215,0,0.3),rgba(255,105,180,0.2)),#000">REPLACE WITH YOUR IMAGE</div>
+<div class="details">
+<h3 class="serif">THE ILLUMINATED WOMAN™</h3>
+<p class="tagline">Couture sculpture with light dress</p>
+<p class="description">An 8–10 ft sculptural female figure wearing an LED-lit dress with 100+ points of light. Tiny cocktail glasses integrated. Nightlife meets art.</p>
+<div class="grid">
+<div><p style="font-size:11px;line-height:1.8">8–10 ft sculptural figure • LED-lit dress (custom pattern) • Tiny cocktail glasses • Remote-controlled lighting</p></div>
+<div class="stats">
+<div><div style="font-size:9px;font-weight:700;color:#666">INVESTMENT</div><div class="stat-value">$35K–$75K</div></div>
+<div><div style="font-size:9px;font-weight:700;color:#666">TIMELINE</div><div class="stat-value">8–10 weeks</div></div>
+</div></div></div></div>
+
+<!-- Continue with remaining exhibitions (condensed for space) -->
+<div class="page exhibition"><div class="hero" style="background:#3a3a3a">REPLACE WITH YOUR IMAGE</div><div class="details"><h3 class="serif">FOAM RUIN LOUNGE™</h3><p class="tagline">Ancient ruins meet nightlife</p><p class="description">Carved foam architecture. Deep cracks, dramatic uplighting. $40K–$100K | 6–10 weeks</p></div></div>
+<div class="page exhibition"><div class="hero" style="background:#ff4500">REPLACE WITH YOUR IMAGE</div><div class="details"><h3 class="serif">THE BURNING WOMAN™</h3><p class="tagline">Towering silhouette with ritual elements</p><p class="description">12–15 ft figure with fire/LED. Phoenix rising energy. $50K–$120K | 10–12 weeks</p></div></div>
+<div class="page exhibition"><div class="hero" style="background:#d4a574">REPLACE WITH YOUR IMAGE</div><div class="details"><h3 class="serif">DESERT APOTHECARY DINNER™</h3><p class="tagline">Ritual dining with herbs and clay</p><p class="description">Each course a "remedy." Food as alchemy. $35K–$80K | 4–6 weeks</p></div></div>
+<div class="page exhibition"><div class="hero" style="background:#2c1810">REPLACE WITH YOUR IMAGE</div><div class="details"><h3 class="serif">FIRELIGHT FEAST™</h3><p class="tagline">Ember-lit dining</p><p class="description">100+ candles. Torches. Primal warmth. $40K–$90K | 4–6 weeks</p></div></div>
+<div class="page exhibition"><div class="hero" style="background:#000">REPLACE WITH YOUR IMAGE</div><div class="details"><h3 class="serif">PROJECTION MAPPING DINING™</h3><p class="tagline">Story-driven visuals</p><p class="description">Walls and tables become cinema. $60K–$150K | 8–10 weeks</p></div></div>
+<div class="page exhibition"><div class="hero" style="background:#ff1493">REPLACE WITH YOUR IMAGE</div><div class="details"><h3 class="serif">COMMERCIAL STILL-LIFE LAB™</h3><p class="tagline">CPG as sculpture</p><p class="description">Shocking pink crates. Citrus waterfalls. $25K–$60K | 2–3 weeks</p></div></div>
+<div class="page exhibition"><div class="hero" style="background:#1a1a1a">REPLACE WITH YOUR IMAGE</div><div class="details"><h3 class="serif">PHOENIX CREATORS GALLERY™</h3><p class="tagline">Community + art</p><p class="description">Underground energy. Local artists. $30K–$70K | 4–6 weeks</p></div></div>
+<div class="page exhibition"><div class="hero" style="background:#d4af37">REPLACE WITH YOUR IMAGE</div><div class="details"><h3 class="serif">CASCADING WORLDS™</h3><p class="tagline">Gravity and time as design</p><p class="description">Citrus fountains. Flower pours. Wax altars. $30K–$75K | 3–5 weeks</p></div></div>
+<div class="page exhibition"><div class="hero" style="background:#ffe4e1">REPLACE WITH YOUR IMAGE</div><div class="details"><h3 class="serif">PETAL TUNNEL EXPERIENCE™</h3><p class="tagline">Couture paper walkway</p><p class="description">20–40 giant paper roses. Romance. $20K–$50K | 4–6 weeks</p></div></div>
+<div class="page exhibition"><div class="hero" style="background:#8b4513">REPLACE WITH YOUR IMAGE</div><div class="details"><h3 class="serif">HERITAGE HACIENDA™</h3><p class="tagline">Destination event design</p><p class="description">Giant fabric lanterns. 100+ candles. $60K–$150K | 6–8 weeks</p></div></div>
+
+<!-- PAGE 22: PHX SERIES -->
+<div class="page" style="padding:60px 50px">
+<h2 style="font-size:42px;margin-bottom:30px;text-align:center" class="serif">PHX: A CITY IN FOUR CHAPTERS™</h2>
+<p style="text-align:center;font-size:16px;color:#666;margin-bottom:50px;font-style:italic">Multi-Act Cultural Franchise for Tourism Boards</p>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:30px">
+<div style="border-left:4px solid #b8860b;padding-left:20px">
+<h3 style="font-size:20px;font-weight:700;margin-bottom:15px">CHAPTER 1: THE GOLDEN ENTRANCE</h3>
+<p style="font-size:13px;line-height:1.8">Schiaparelli-level surrealism. Golden portal, shocking pink moments, luxury photo ops.</p>
+</div>
+<div style="border-left:4px solid #000;padding-left:20px">
+<h3 style="font-size:20px;font-weight:700;margin-bottom:15px">CHAPTER 2: ICE HOUSE DINNERS</h3>
+<p style="font-size:13px;line-height:1.8">Cinematic hospitality film. Long tables, dramatic lighting, chef collaborations. A24 aesthetic.</p>
+</div>
+<div style="border-left:4px solid #8b0000;padding-left:20px">
+<h3 style="font-size:20px;font-weight:700;margin-bottom:15px">CHAPTER 3: GALLERY NIGHT</h3>
+<p style="font-size:13px;line-height:1.8">Community + art + immersive installations. Underground energy, local artists featured.</p>
+</div>
+<div style="border-left:4px solid #d4a574;padding-left:20px">
+<h3 style="font-size:20px;font-weight:700;margin-bottom:15px">CHAPTER 4: CANDLE SANCTUARY</h3>
+<p style="font-size:13px;line-height:1.8">Ritual experience with The Melting God. 100+ candles, meditation, wine tastings.</p>
+</div>
+</div>
+<div style="background:#f5f1e8;padding:30px;margin-top:40px;text-align:center;border-radius:8px">
+<p style="font-size:14px;margin-bottom:15px"><strong>PERFECT FOR:</strong> Tourism boards, city cultural initiatives, hospitality groups</p>
+<p style="font-size:24px;font-weight:700;color:#b8860b">$200K–$500K (full series) | $50K–$150K (single chapter)</p>
+</div></div>
+
+<!-- PAGE 23: DIVIDER -->
+<div class="page divider">
+<h2 class="serif">À LA CARTE INSTALLATIONS</h2>
+<p>Build Your Own World • 70+ Modular Elements</p>
+</div>
+
+<!-- PAGES 24-30: À LA CARTE GRIDS (7 pages) -->
+<div class="page grid-page">
+<div class="grid-header"><h3 class="serif">SCULPTURAL SURREALISM</h3><p>Body-fragment sculptures | Golden portals | Surrealist luxury</p></div>
+<div class="install-grid">
+<div class="item"><div class="item-img">IMG</div><h4>Golden Face Entrance</h4><div class="price">$2,500</div></div>
+<div class="item"><div class="item-img">IMG</div><h4>Oversized Ear (Sound-Reactive)</h4><div class="price">$1,800</div></div>
+<div class="item"><div class="item-img">IMG</div><h4>Opening/Closing Eye</h4><div class="price">$2,000</div></div>
+<div class="item"><div class="item-img">IMG</div><h4>Floating Hands Holding Objects</h4><div class="price">$1,500</div></div>
+<div class="item"><div class="item-img">IMG</div><h4>Torso Emerging from Wall</h4><div class="price">$2,500</div></div>
+<div class="item"><div class="item-img">IMG</div><h4>Surreal Busts on Pedestals</h4><div class="price">$1,200</div></div>
+<div class="item"><div class="item-img">IMG</div><h4>Gold Sun Halo (Bar/DJ Backdrop)</h4><div class="price">$2,000</div></div>
+<div class="item"><div class="item-img">IMG</div><h4>Desert Goddess Figure</h4><div class="price">$3,000</div></div>
+<div class="item"><div class="item-img">IMG</div><h4>Full Couture Gown Sculpture</h4><div class="price">$3,500</div></div>
+</div></div>
+
+<div class="page grid-page">
+<div class="grid-header"><h3 class="serif">COMMERCIAL STILL-LIFE CHAOS</h3><p>Crates | Roses | Citrus | Product as sculpture</p></div>
+<div class="install-grid">
+<div class="item"><div class="item-img">IMG</div><h4>Neon Crates + Roses</h4><div class="price">$1,500</div></div>
+<div class="item"><div class="item-img">IMG</div><h4>Citrus Waterfall Sculpture</h4><div class="price">$2,000</div></div>
+<div class="item"><div class="item-img">IMG</div><h4>Cup × Orchid Tower</h4><div class="price">$1,800</div></div>
+<div class="item"><div class="item-img">IMG</div><h4>Stacked Cans Bursting with Florals</h4><div class="price">$1,500</div></div>
+<div class="item"><div class="item-img">IMG</div><h4>Popcorn Explosion Wall</h4><div class="price">$2,500</div></div>
+<div class="item"><div class="item-img">IMG</div><h4>Bread + Florals Still-Life</h4><div class="price">$1,200</div></div>
+<div class="item"><div class="item-img">IMG</div><h4>Branded Beverage Pyramids</h4><div class="price">$1,000</div></div>
+<div class="item"><div class="item-img">IMG</div><h4>Fruit Falling from Ceiling</h4><div class="price">$2,000</div></div>
+<div class="item"><div class="item-img">IMG</div><h4>Ice Cream Scoop Wall</h4><div class="price">$2,500</div></div>
+</div></div>
+
+<div class="page grid-page">
+<div class="grid-header"><h3 class="serif">PAPER COUTURE & FOAM FLORALS</h3><p>Giant roses | Draped gowns | Petal installations</p></div>
+<div class="install-grid">
+<div class="item"><div class="item-img">IMG</div><h4>Ceiling of Giant Roses</h4><div class="price">$5,000</div></div>
+<div class="item"><div class="item-img">IMG</div><h4>Petal Tunnel Walkway</h4><div class="price">$4,000</div></div>
+<div class="item"><div class="item-img">IMG</div><h4>Sculpted Paper Pleats Wall</h4><div class="price">$2,500</div></div>
+<div class="item"><div class="item-img">IMG</div><h4>Paper Wings (Bar/DJ)</h4><div class="price">$2,000</div></div>
+<div class="item"><div class="item-img">IMG</div><h4>Draped Paper Gowns</h4><div class="price">$1,800</div></div>
+<div class="item"><div class="item-img">IMG</div><h4>Foam Floral Sculptures</h4><div class="price">$1,500</div></div>
+<div class="item"><div class="item-img">IMG</div><h4>Paper Chandeliers</h4><div class="price">$1,200</div></div>
+<div class="item"><div class="item-img">IMG</div><h4>3D Petals Climbing Walls</h4><div class="price">$2,000</div></div>
+<div class="item"><div class="item-img">IMG</div><h4>Giant Bouquet from Ceiling</h4><div class="price">$2,500</div></div>
+</div></div>
+
+<div class="page grid-page">
+<div class="grid-header"><h3 class="serif">CASCADING & MELTING WORLDS</h3><p>Gravity and time as design elements</p></div>
+<div class="install-grid">
+<div class="item"><div class="item-img">IMG</div><h4>Candle Cathedral</h4><div class="price">$5,000</div></div>
+<div class="item"><div class="item-img">IMG</div><h4>Honey Drip Wall</h4><div class="price">$2,500</div></div>
+<div class="item"><div class="item-img">IMG</div><h4>Citrus Fountain</h4><div class="price">$2,000</div></div>
+<div class="item"><div class="item-img">IMG</div><h4>Wine Spill Sculpture</h4><div class="price">$2,000</div></div>
+<div class="item"><div class="item-img">IMG</div><h4>Melting Mannequin</h4><div class="price">$1,800</div></div>
+<div class="item"><div class="item-img">IMG</div><h4>Flower Pour-Over Bar</h4><div class="price">$2,500</div></div>
+<div class="item"><div class="item-img">IMG</div><h4>Ice Melt Block</h4><div class="price">$1,500</div></div>
+<div class="item"><div class="item-img">IMG</div><h4>Wax Altar</h4><div class="price">$2,000</div></div>
+<div class="item"><div class="item-img">IMG</div><h4>Lava-Flow Foam Sculpture</h4><div class="price">$2,500</div></div>
+</div></div>
+
+<div class="page grid-page">
+<div class="grid-header"><h3 class="serif">TEXTURED WALL WORLDS</h3><p>Carved foam | Plaster | Gold | Ancient ruins</p></div>
+<div class="install-grid">
+<div class="item"><div class="item-img">IMG</div><h4>Plaster Face from Wall</h4><div class="price">$2,500</div></div>
+<div class="item"><div class="item-img">IMG</div><h4>Hieroglyphic Foam Panels</h4><div class="price">$2,000</div></div>
+<div class="item"><div class="item-img">IMG</div><h4>Gold Crack Wall</h4><div class="price">$3,000</div></div>
+<div class="item"><div class="item-img">IMG</div><h4>Torn Paper Mural</h4><div class="price">$1,800</div></div>
+<div class="item"><div class="item-img">IMG</div><h4>Ancient Ruin Relief Panels</h4><div class="price">$2,500</div></div>
+<div class="item"><div class="item-img">IMG</div><h4>Sand-Texture Wall</h4><div class="price">$2,000</div></div>
+<div class="item"><div class="item-img">IMG</div><h4>Sculpted Wood Ribs</h4><div class="price">$3,000</div></div>
+<div class="item"><div class="item-img">IMG</div><h4>Faux Stone Columns</h4><div class="price">$2,500</div></div>
+<div class="item"><div class="item-img">IMG</div><h4>Hammered Gold Wall</h4><div class="price">$3,500</div></div>
+</div></div>
+
+<div class="page grid-page">
+<div class="grid-header"><h3 class="serif">CINEMATIC DINING ENVIRONMENTS</h3><p>Film-quality tablescapes and ritual dining</p></div>
+<div class="install-grid">
+<div class="item"><div class="item-img">IMG</div><h4>Ice House Dinner</h4><div class="price">$5,000</div></div>
+<div class="item"><div class="item-img">IMG</div><h4>Warehouse Ritual Table</h4><div class="price">$4,000</div></div>
+<div class="item"><div class="item-img">IMG</div><h4>Firelight Feast</h4><div class="price">$5,000</div></div>
+<div class="item"><div class="item-img">IMG</div><h4>Apothecary Altar Dinner</h4><div class="price">$4,000</div></div>
+<div class="item"><div class="item-img">IMG</div><h4>Candle Sacrament Table</h4><div class="price">$3,000</div></div>
+<div class="item"><div class="item-img">IMG</div><h4>Shadow Tasting Menu</h4><div class="price">$3,500</div></div>
+<div class="item"><div class="item-img">IMG</div><h4>Chef's Table Film Set</h4><div class="price">$5,000</div></div>
+<div class="item"><div class="item-img">IMG</div><h4>Projection Dining</h4><div class="price">$6,000</div></div>
+<div class="item"><div class="item-img">IMG</div><h4>Desert Night Banquet</h4><div class="price">$5,000</div></div>
+</div></div>
+
+<div class="page grid-page">
+<div class="grid-header"><h3 class="serif">MONUMENTAL FIGURES</h3><p>The Melting God | Illuminated Woman | Desert guardians</p></div>
+<div class="install-grid">
+<div class="item"><div class="item-img">IMG</div><h4>The Melting God™</h4><div class="price">$3K–$6K</div></div>
+<div class="item"><div class="item-img">IMG</div><h4>Illuminated Woman™</h4><div class="price">$3,500+</div></div>
+<div class="item"><div class="item-img">IMG</div><h4>Wax Guardian</h4><div class="price">$3,000</div></div>
+<div class="item"><div class="item-img">IMG</div><h4>Desert Oracle</h4><div class="price">$3,500</div></div>
+<div class="item"><div class="item-img">IMG</div><h4>Foam Desert Angel</h4><div class="price">$3,000</div></div>
+<div class="item"><div class="item-img">IMG</div><h4>Torch Bearer</h4><div class="price">$2,500</div></div>
+<div class="item"><div class="item-img">IMG</div><h4>Resin Sun Priest</h4><div class="price">$4,000</div></div>
+<div class="item"><div class="item-img">IMG</div><h4>Plaster Eyes Wall</h4><div class="price">$2,500</div></div>
+<div class="item"><div class="item-img">IMG</div><h4>Golden Guardian</h4><div class="price">$5,000</div></div>
+</div></div>
+
+<!-- PAGE 31: CURATED PACKAGES -->
+<div class="page" style="padding:60px 50px;background:#f5f1e8">
+<h2 style="font-size:36px;margin-bottom:50px;text-align:center" class="serif">CURATED PACKAGES</h2>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:40px">
+<div style="background:#fff;padding:30px;border-top:4px solid #b8860b;border-radius:8px">
+<h3 style="font-size:22px;margin-bottom:20px;color:#b8860b" class="serif">THE SPIRITS RITUAL</h3>
+<p style="font-size:11px;color:#666;margin-bottom:20px">Perfect for tequila, mezcal, whiskey brands</p>
+<p style="font-size:13px;margin-bottom:15px">Cathedral Bar installation • Collectible glassware (100 units) • Spirits tasting ritual design • Event documentation</p>
+<p style="font-size:24px;font-weight:700;color:#b8860b;margin-top:20px">$75K</p>
+<p style="font-size:11px;color:#666">100–150 guests | 8 weeks lead time</p>
+</div>
+<div style="background:#fff;padding:30px;border-top:4px solid #ff1493;border-radius:8px">
+<h3 style="font-size:22px;margin-bottom:20px;color:#ff1493" class="serif">THE FASHION MOMENT</h3>
+<p style="font-size:11px;color:#666;margin-bottom:20px">Perfect for runway afterparties, brand launches</p>
+<p style="font-size:13px;margin-bottom:15px">Cleopatra Gold Portal entrance • Shocking Pink Moment • Petal Salon ceiling installation • Collectible matchboxes + prints</p>
+<p style="font-size:24px;font-weight:700;color:#ff1493;margin-top:20px">$65K</p>
+<p style="font-size:11px;color:#666">75–100 guests | 6 weeks lead time</p>
+</div>
+<div style="background:#fff;padding:30px;border-top:4px solid #8b0000;border-radius:8px">
+<h3 style="font-size:22px;margin-bottom:20px;color:#8b0000" class="serif">THE CULTURAL CELEBRATION</h3>
+<p style="font-size:11px;color:#666;margin-bottom:20px">Perfect for heritage moments, tourism campaigns</p>
+<p style="font-size:13px;margin-bottom:15px">Lantern Forest (150 lanterns) • Cultural sculptural elements • Food sculpture bar • Collectible objects</p>
+<p style="font-size:24px;font-weight:700;color:#8b0000;margin-top:20px">$55K</p>
+<p style="font-size:11px;color:#666">150–200 guests | 4 weeks lead time</p>
+</div>
+<div style="background:#fff;padding:30px;border-top:4px solid #000;border-radius:8px">
+<h3 style="font-size:22px;margin-bottom:20px" class="serif">THE WELLNESS RETREAT</h3>
+<p style="font-size:11px;color:#666;margin-bottom:20px">Perfect for fragrance, meditation, wine brands</p>
+<p style="font-size:13px;margin-bottom:15px">Candle Sanctuary installation • The Melting God centerpiece • Scent design (3 zones) • Ritual participation design</p>
+<p style="font-size:24px;font-weight:700;color:#000;margin-top:20px">$70K</p>
+<p style="font-size:11px;color:#666">50–100 guests | 8 weeks lead time</p>
+</div>
+</div>
+<p style="text-align:center;margin-top:40px;font-size:12px;color:#666;font-style:italic">Custom packages available • All packages include basic event documentation and collectible objects</p>
+</div>
+
+<!-- PAGE 32: COLLECTIBLES -->
+<div class="page" style="padding:60px 50px">
+<h2 style="font-size:36px;margin-bottom:20px;text-align:center" class="serif">COLLECTIBLE OBJECTS</h2>
+<p style="text-align:center;font-size:16px;color:#666;margin-bottom:50px;font-style:italic">Guests Own Equity in the Experience</p>
+<div style="font-size:14px;line-height:2.8;max-width:800px;margin:0 auto">
+<p><strong>Custom Ceramic Plates</strong> — Guests eat from them, take home ........................... $35–$85 (min 50)</p>
+<p><strong>Collectible Glassware</strong> — Branded cocktail glasses .............................................. $20–$45 (min 100)</p>
+<p><strong>Limited Edition Matchboxes</strong> — Surrealist illustration ............................................ Complimentary (min 200)</p>
+<p><strong>Fragrance Samples</strong> — Custom scent in vintage bottle ........................................ Complimentary (min 200)</p>
+<p><strong>Art Prints</strong> — Event-specific, numbered ................................................................ $75–$125 (min 50)</p>
+<p><strong>AI-Generated Artwork</strong> — Guest-created during event .......................................... $50–$75 (unlimited)</p>
+<p><strong>Event Zines</strong> — Printed post-event, mailed ............................................................. Complimentary (print-on-demand)</p>
+<p><strong>Letterpress Bookplates</strong> — Guest's name + event details ..................................... $10–$20 (min 100)</p>
+<p><strong>Wax Talismans</strong> — Hand-poured at event .............................................................. $15–$30 (50–200)</p>
+<p><strong>Embossed Passports</strong> — Event entry + stamp stations ......................................... Complimentary (min 200)</p>
+</div>
+<div style="background:#f5f1e8;padding:30px;margin-top:50px;text-align:center;border-left:4px solid #b8860b;max-width:600px;margin-left:auto;margin-right:auto;border-radius:8px">
+<p style="font-size:16px;font-weight:700;margin-bottom:10px;color:#b8860b">TOTAL COLLECTIBLE VALUE</p>
+<p style="font-size:14px;margin-bottom:5px">Per Guest (if purchased separately): <strong>$200–$400</strong></p>
+<p style="font-size:14px">Actual Cost to Client (at scale): <strong>$50–$100/guest</strong></p>
+</div>
+</div>
+
+<!-- PAGE 33: SPONSORSHIP -->
+<div class="page" style="padding:60px 50px;background:#f5f1e8">
+<h2 style="font-size:36px;margin-bottom:20px;text-align:center" class="serif">SPONSORSHIP INTEGRATION</h2>
+<p style="text-align:center;font-size:16px;color:#666;margin-bottom:50px;font-style:italic">Sponsors Woven Into the Narrative, Not Added On</p>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:40px">
+<div style="background:#fff;padding:30px;border-top:4px solid #b8860b;border-radius:8px">
+<div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:20px">
+<h3 style="font-size:18px;font-weight:700">TITLE SPONSOR</h3>
+<p style="font-size:20px;font-weight:700;color:#b8860b">$50K–$150K</p>
+</div>
+<p style="font-size:13px;line-height:1.8;margin-bottom:20px;color:#666">Owns the entire world. Event named after them, product integrated into every room, exclusive branding on collectibles.</p>
+<div style="background:#f5f1e8;padding:15px;border-radius:4px">
+<p style="font-size:11px;font-weight:700;margin-bottom:8px">EXAMPLE:</p>
+<p style="font-size:12px;line-height:1.6">Patrón sponsors The Cathedral Bar → tequila displayed as sculpture on backlit shelves, custom Patrón glassware.</p>
+</div>
+</div>
+<div style="background:#fff;padding:30px;border-top:4px solid #8b0000;border-radius:8px">
+<div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:20px">
+<h3 style="font-size:18px;font-weight:700">ROOM SPONSOR</h3>
+<p style="font-size:20px;font-weight:700;color:#8b0000">$15K–$50K</p>
+</div>
+<p style="font-size:13px;line-height:1.8;margin-bottom:20px;color:#666">Owns one installation or space. Product integrated into that room, collectible co-branded, photo station in their space.</p>
+<div style="background:#f5f1e8;padding:15px;border-radius:4px">
+<p style="font-size:11px;font-weight:700;margin-bottom:8px">EXAMPLE:</p>
+<p style="font-size:12px;line-height:1.6">Aesop sponsors The Petal Salon → hand soap in vintage vessels, custom ceramic plates, fragrance diffused throughout.</p>
+</div>
+</div>
+<div style="background:#fff;padding:30px;border-top:4px solid #d4af37;border-radius:8px">
+<div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:20px">
+<h3 style="font-size:18px;font-weight:700">COLLECTIBLE SPONSOR</h3>
+<p style="font-size:20px;font-weight:700;color:#d4af37">$5K–$20K</p>
+</div>
+<p style="font-size:13px;line-height:1.8;margin-bottom:20px;color:#666">Owns the tangible memory. Co-branded collectible object, logo on packaging, brand association with memory.</p>
+<div style="background:#f5f1e8;padding:15px;border-radius:4px">
+<p style="font-size:11px;font-weight:700;margin-bottom:8px">EXAMPLE:</p>
+<p style="font-size:12px;line-height:1.6">Herman Miller sponsors collectible coaster set with mid-century modern design aesthetic.</p>
+</div>
+</div>
+<div style="background:#fff;padding:30px;border-top:4px solid #000;border-radius:8px">
+<div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:20px">
+<h3 style="font-size:18px;font-weight:700">MEDIA PARTNER</h3>
+<p style="font-size:20px;font-weight:700;color:#000">Trade/Barter</p>
+</div>
+<p style="font-size:13px;line-height:1.8;margin-bottom:20px;color:#666">Amplification in exchange for access. Exclusive content rights, VIP guest list access, logo on digital materials.</p>
+<div style="background:#f5f1e8;padding:15px;border-radius:4px">
+<p style="font-size:11px;font-weight:700;margin-bottom:8px">VALUE EXCHANGE:</p>
+<p style="font-size:12px;line-height:1.6">Press coverage, social amplification, audience reach in exchange for event access and content rights.</p>
+</div>
+</div>
+</div>
+</div>
+
+<!-- PAGE 34: PRICING OVERVIEW -->
+<div class="page" style="padding:60px 50px">
+<h2 style="font-size:36px;margin-bottom:50px;text-align:center" class="serif">INVESTMENT RANGES & WHAT'S INCLUDED</h2>
+<div style="max-width:800px;margin:0 auto">
+<div style="font-size:15px;line-height:3;margin-bottom:50px;border-bottom:1px solid #e0e0e0;padding-bottom:10px">
+<div style="display:flex;justify-content:space-between"><span><strong>À la carte installations</strong></span><span style="color:#b8860b;font-weight:700">$1,000–$6,000</span></div>
+<div style="display:flex;justify-content:space-between"><span><strong>Signature Exhibitions</strong></span><span style="color:#b8860b;font-weight:700">$20K–$150K</span></div>
+<div style="display:flex;justify-content:space-between"><span><strong>City campaigns (PHX Series)</strong></span><span style="color:#b8860b;font-weight:700">$200K–$500K</span></div>
+<div style="display:flex;justify-content:space-between"><span><strong>Bespoke commissions</strong></span><span style="color:#b8860b;font-weight:700">$100K+</span></div>
+</div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:50px;margin-bottom:50px">
+<div>
+<h3 style="font-size:18px;font-weight:700;margin-bottom:20px;letter-spacing:1px">WHAT'S INCLUDED</h3>
+<ul style="list-style:none;padding:0;font-size:13px;line-height:2.2">
+<li style="padding-left:20px;position:relative"><span style="position:absolute;left:0;color:#b8860b;font-size:16px">✓</span>Design consultation + concept</li>
+<li style="padding-left:20px;position:relative"><span style="position:absolute;left:0;color:#b8860b;font-size:16px">✓</span>Fabrication of sculptural elements</li>
+<li style="padding-left:20px;position:relative"><span style="position:absolute;left:0;color:#b8860b;font-size:16px">✓</span>Installation + strike<br><span style="font-size:11px;color:#666">(within 100 miles Phoenix/LA)</span></li>
+<li style="padding-left:20px;position:relative"><span style="position:absolute;left:0;color:#b8860b;font-size:16px">✓</span>Basic event documentation</li>
+</ul>
+</div>
+<div>
+<h3 style="font-size:18px;font-weight:700;margin-bottom:20px;letter-spacing:1px">ADD SEPARATELY</h3>
+<ul style="list-style:none;padding:0;font-size:13px;line-height:2.2">
+<li style="padding-left:20px;position:relative"><span style="position:absolute;left:0;color:#666">•</span>Venue rental</li>
+<li style="padding-left:20px;position:relative"><span style="position:absolute;left:0;color:#666">•</span>Catering / beverages</li>
+<li style="padding-left:20px;position:relative"><span style="position:absolute;left:0;color:#666">•</span>Staffing (bartenders, servers)</li>
+<li style="padding-left:20px;position:relative"><span style="position:absolute;left:0;color:#666">•</span>Travel beyond 100-mile radius</li>
+<li style="padding-left:20px;position:relative"><span style="position:absolute;left:0;color:#666">•</span>Premium documentation ($8K–$20K)</li>
+<li style="padding-left:20px;position:relative"><span style="position:absolute;left:0;color:#666">•</span>Permits / insurance</li>
+</ul>
+</div>
+</div>
+<div style="background:#f5f1e8;padding:30px;border-left:4px solid #b8860b;border-radius:8px">
+<h3 style="font-size:16px;font-weight:700;margin-bottom:20px;letter-spacing:1px">SCALING OPTIONS</h3>
+<p style="font-size:13px;line-height:1.8;margin-bottom:20px">All Signature Exhibitions can be scaled to fit your budget:</p>
+<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:20px;font-size:12px">
+<div><p style="font-weight:700;margin-bottom:8px">• FULL BUILD</p><p style="color:#666">Complete installation as designed</p></div>
+<div><p style="font-weight:700;margin-bottom:8px">• MINI VERSION</p><p style="color:#666">Key elements only</p></div>
+<div><p style="font-weight:700;margin-bottom:8px">• DIY COLLABORATION</p><p style="color:#666">We fabricate, you install</p></div>
+</div>
+<p style="font-size:11px;margin-top:20px;color:#666;font-style:italic">Phoenix local clients: Ask about community rates. National brands: All pricing includes premium documentation and collectibles.</p>
+</div>
+</div>
+</div>
+
+<!-- PAGE 35: TERMS & TIMELINE -->
+<div class="page" style="padding:60px 50px;background:#f5f1e8">
+<h2 style="font-size:36px;margin-bottom:50px;text-align:center" class="serif">PAYMENT TERMS & LEAD TIMES</h2>
+<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-bottom:50px">
+<div style="background:#fff;padding:30px;border-top:4px solid #b8860b;border-radius:8px">
+<h3 style="font-size:18px;font-weight:700;margin-bottom:20px;letter-spacing:1px">PAYMENT</h3>
+<div style="margin-bottom:25px">
+<p style="font-size:12px;font-weight:700;margin-bottom:10px;color:#b8860b">STANDARD TERMS</p>
+<p style="font-size:13px;line-height:1.8">50% deposit upon signing<br>50% due 2 weeks before event</p>
+</div>
+<div>
+<p style="font-size:12px;font-weight:700;margin-bottom:10px;color:#b8860b">ENTERPRISE CLIENTS</p>
+<p style="font-size:13px;line-height:1.8">33% deposit<br>33% at 4 weeks before<br>34% at completion</p>
+</div>
+</div>
+<div style="background:#fff;padding:30px;border-top:4px solid #8b0000;border-radius:8px">
+<h3 style="font-size:18px;font-weight:700;margin-bottom:20px;letter-spacing:1px">LEAD TIME</h3>
+<div style="font-size:13px;line-height:2.5">
+<p><strong>À LA CARTE</strong><br>1–3 weeks</p>
+<p><strong>SIGNATURE EXHIBITIONS</strong><br>6–12 weeks</p>
+<p><strong>CITY CAMPAIGNS</strong><br>4–12 months</p>
+<p><strong>BESPOKE</strong><br>12–20 weeks</p>
+</div>
+</div>
+<div style="background:#fff;padding:30px;border-top:4px solid #d4af37;border-radius:8px">
+<h3 style="font-size:18px;font-weight:700;margin-bottom:20px;letter-spacing:1px">DISCOUNTS</h3>
+<div style="font-size:13px;line-height:2.2">
+<p><strong>MULTI-EVENT</strong><br>10–15% discount</p>
+<p><strong>REPEAT CLIENTS</strong><br>10% loyalty discount</p>
+<p><strong>OFF-SEASON</strong><br>10% discount<br><span style="font-size:11px;color:#666">(Jan–March)</span></p>
+<p><strong>NON-PROFIT</strong><br>15–20% discount</p>
+</div>
+</div>
+</div>
+<div style="background:#fff;padding:40px;text-align:center;border-radius:8px">
+<h3 style="font-size:20px;font-weight:700;margin-bottom:30px;color:#b8860b">BOOKING TIMELINE</h3>
+<div style="display:flex;justify-content:space-between;align-items:center;max-width:800px;margin:0 auto">
+<div style="text-align:center">
+<div style="width:60px;height:60px;border-radius:50%;background:#b8860b;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:20px;margin:0 auto 15px">1</div>
+<p style="font-size:12px;font-weight:700">INQUIRY</p>
+<p style="font-size:11px;color:#666">Within 48 hours</p>
+</div>
+<div style="flex:1;height:2px;background:#e0e0e0;margin:0 20px"></div>
+<div style="text-align:center">
+<div style="width:60px;height:60px;border-radius:50%;background:#b8860b;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:20px;margin:0 auto 15px">2</div>
+<p style="font-size:12px;font-weight:700">PROPOSAL</p>
+<p style="font-size:11px;color:#666">3–5 days</p>
+</div>
+<div style="flex:1;height:2px;background:#e0e0e0;margin:0 20px"></div>
+<div style="text-align:center">
+<div style="width:60px;height:60px;border-radius:50%;background:#b8860b;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:20px;margin:0 auto 15px">3</div>
+<p style="font-size:12px;font-weight:700">CONTRACT</p>
+<p style="font-size:11px;color:#666">50% deposit</p>
+</div>
+<div style="flex:1;height:2px;background:#e0e0e0;margin:0 20px"></div>
+<div style="text-align:center">
+<div style="width:60px;height:60px;border-radius:50%;background:#b8860b;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:20px;margin:0 auto 15px">4</div>
+<p style="font-size:12px;font-weight:700">PRODUCTION</p>
+<p style="font-size:11px;color:#666">6–12 weeks</p>
+</div>
+</div>
+</div>
+</div>
+
+<!-- PAGE 36: CONTACT & INQUIRY FORM -->
+<div class="page contact">
+<h2 class="serif">LET'S CURATE YOUR EXPERIENCE</h2>
+<div style="font-size:18px;margin-bottom:40px">
+<p>📧 shelbi@globalxstudios.com</p>
+<p>📱 Instagram: @globalxstudios</p>
+
+</div>
+
+<div class="form-container">
+<form id="contactForm" action="https://formspree.io/f/xykwqeav" method="POST">
+<div class="form-group">
+<label for="name">YOUR NAME *</label>
+<input type="text" id="name" name="name" required>
+</div>
+<div class="form-group">
+<label for="email">YOUR EMAIL *</label>
+<input type="email" id="email" name="email" required>
+</div>
+<div class="form-group">
+<label for="company">COMPANY / BRAND</label>
+<input type="text" id="company" name="company">
+</div>
+<div class="form-group">
+<label for="event-type">EVENT TYPE *</label>
+<select id="event-type" name="event-type" required>
+<option value="">Select...</option>
+<option value="spirits-launch">Spirits Launch</option>
+<option value="fashion-event">Fashion Event</option>
+<option value="hospitality">Hospitality / Hotel</option>
+<option value="tourism">Tourism Campaign</option>
+<option value="private-event">Private Event</option>
+<option value="bespoke">Bespoke Commission</option>
+<option value="other">Other</option>
+</select>
+</div>
+<div class="form-group">
+<label for="budget">BUDGET RANGE *</label>
+<select id="budget" name="budget" required>
+<option value="">Select...</option>
+<option value="under-25k">Under $25K</option>
+<option value="25-50k">$25K–$50K</option>
+<option value="50-100k">$50K–$100K</option>
+<option value="100-200k">$100K–$200K</option>
+<option value="200k-plus">$200K+</option>
+</select>
+</div>
+<div class="form-group">
+<label for="message">TELL US ABOUT YOUR VISION *</label>
+<textarea id="message" name="message" placeholder="Event goals, guest count, timeline, inspiration..." required></textarea>
+</div>
+<button type="submit" class="submit-btn">SUBMIT INQUIRY</button>
+</form>
+<div class="success-message" id="successMessage">
+<strong>✓ Thank you!</strong><br>
+We'll respond within 48 hours with a curated recommendation.
+</div>
+</div>
+
+<p style="margin-top:40px;font-size:13px;color:#666;max-width:600px">We'll respond within 48 hours with a curated recommendation, custom mood boards, preliminary timeline, and pricing.</p>
+</div>
+
+</div>
+
+<div class="nav">
+<button class="btn" onclick="nav('prev')">← Previous</button>
+<button class="btn" onclick="nav('next')">Next →</button>
+</div>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+let current=1;
+const total=36;
+document.getElementById('current').textContent=current;
+
+function nav(dir){
+const pages=document.querySelectorAll('.page');
+if(dir==='next'&&current<total)current++;
+else if(dir==='prev'&&current>1)current--;
+pages[current-1].scrollIntoView({behavior:'smooth'});
+document.getElementById('current').textContent=current;
+}
+
+const observer=new IntersectionObserver((entries)=>{
+entries.forEach(entry=>{
+if(entry.isIntersecting){
+const pages=Array.from(document.querySelectorAll('.page'));
+current=pages.indexOf(entry.target)+1;
+document.getElementById('current').textContent=current;
+}
+});
+},{threshold:0.5});
+
+document.querySelectorAll('.page').forEach(p=>observer.observe(p));
+
+document.addEventListener('keydown',(e)=>{
+if(e.key==='ArrowRight'||e.key==='ArrowDown')nav('next');
+else if(e.key==='ArrowLeft'||e.key==='ArrowUp')nav('prev');
+});
+
+// Form handling
+document.getElementById('contactForm').addEventListener('submit',function(e){
+e.preventDefault();
+const form=e.target;
+const data=new FormData(form);
+fetch(form.action,{
+method:'POST',
+body:data,
+headers:{'Accept':'application/json'}
+}).then(response=>{
+if(response.ok){
+form.reset();
+do
